@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/seNNTRIX/.github/main/assets/sentrix-mark.png" alt="SentriX X logo" width="112" height="112">
-
 # SentriX
 
 ### 쿠버네티스 MSA 환경의 관측성 기반 장애 탐지 및 RCA 시스템
